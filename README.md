@@ -57,6 +57,7 @@ Artificial Intelligence
 
 # 🚀 Projects
 Currently working on developing projects related to:
+
 Data Analysis
 
 Machine Learning
