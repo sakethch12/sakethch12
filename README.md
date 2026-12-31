@@ -15,7 +15,7 @@
 - 📊 Interested in Power BI and Data Visualization
 - 🚀 Exploring real-world data-driven solutions
 - 📚 Always learning new technologies
-  ---
+  
   
 ## 🎯 Career Objective
 To build a strong foundation in Data Science and Artificial Intelligence, apply analytical and technical skills to real-world problems, and contribute to innovative and data-driven solutions.
