@@ -43,17 +43,26 @@ To build a strong foundation in Data Science and Artificial Intelligence, apply 
 
 # 🌱 Currently Learning
 Python for Data Science
+
 Data Structures and Algorithms
+
 Exploratory Data Analysis
+
 Data Visualization
+
 Machine Learning
+
 Artificial Intelligence
+
 
 # 🚀 Projects
 Currently working on developing projects related to:
 Data Analysis
+
 Machine Learning
+
 Data Visualization
+
 Real-world problem-solving
 
 ## 📜 Certifications & Internships
